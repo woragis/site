@@ -100,8 +100,8 @@ export const projects: Project[] = [
     selected: true,
     published: false,
     links: [
-      { label: "Abrir demo", href: "https://saas-weatherly.vercel.app" },
-      { label: "Código web", href: "https://github.com/woragis/saas-weatherly" },
+      { label: "Abrir demo", href: "https://weatherly.jezreel.dev" },
+      { label: "Código web", href: "https://github.com/woragis/weatherly" },
       { label: "Código mobile", href: "https://github.com/woragis/saas-weatherly-mobile" },
     ],
   },
@@ -235,7 +235,7 @@ export const projects: Project[] = [
       "O código revisado contém uma aplicação web com onboarding, aprendizagem e revisão. O plano é levar o produto às lojas Android e iOS; a publicação e um cliente mobile ainda não estão confirmados neste repositório.",
     selected: true,
     published: false,
-    links: [{ label: "Repositório", href: "https://github.com/woragis/gaudivo" }],
+    links: [{ label: "Abrir demo", href: "https://gaudivo.jezreel.dev" }, { label: "Repositório", href: "https://github.com/woragis/gaudivo" }],
   },
   {
     slug: "scholar",
@@ -276,6 +276,7 @@ export const projects: Project[] = [
   },
   {
     slug: "treino-pessoal",
+    links: [{ label: "Abrir demo", href: "https://treino.jezreel.dev" }],
     title: "Protótipo de acompanhamento de treinos",
     eyebrow: "Protótipo · fitness",
     summary:
@@ -345,7 +346,7 @@ export const projects: Project[] = [
       "Projeto em estágio inicial, ainda sem uma demonstração funcional de wiki. Esta página registra a intenção e o estado observado; qualquer conteúdo, imagem ou identidade visual deve respeitar as fontes e políticas aplicáveis, sem sugerir vínculo oficial com a Riot Games.",
     selected: true,
     published: false,
-    links: [{ label: "Repositório", href: "https://github.com/woragis/valorant-wiki" }],
+    links: [{ label: "Abrir demo", href: "https://valorant.jezreel.dev" }, { label: "Repositório", href: "https://github.com/woragis/valorant-wiki" }],
   },
   {
     slug: "parties",
