@@ -554,6 +554,7 @@ export const projects: Project[] = [
   },
   {
     slug: "pokemon-wiki",
+    links: [{ label: "Abrir demo", href: "https://pokewiki.jezreel.dev" }],
     title: "Pokémon Wiki · em validação",
     eyebrow: "Projeto de fã · escopo a confirmar",
     summary:
