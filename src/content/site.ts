@@ -140,7 +140,7 @@ export const projects: Project[] = [
       "A documentação delimita o escopo atual: emissão fiscal e integração TEF ficam fora do produto. A demonstração deve usar dados fictícios e não exibir as contas seed documentadas no README.",
     selected: true,
     published: false,
-    links: [{ label: "Repositório", href: "https://github.com/woragis/prateleira" }],
+    links: [{ label: "Abrir prévia", href: "https://prateleira.jezreel.dev" }, { label: "Repositório", href: "https://github.com/woragis/prateleira" }],
   },
   {
     slug: "enem-study",
@@ -159,7 +159,7 @@ export const projects: Project[] = [
       "O case descreve o estado atual do código, não um lançamento concluído. O ambiente local usa IA demonstrativa por padrão; a correção de redação, o tutor e a cobertura do banco de questões precisam de validação antes de serem apresentados como recursos prontos.",
     selected: true,
     published: false,
-    links: [{ label: "Repositório", href: "https://github.com/woragis/saas-enem" }],
+    links: [{ label: "Abrir prévia", href: "https://enem.jezreel.dev" }, { label: "Repositório", href: "https://github.com/woragis/saas-enem" }],
   },
   {
     slug: "festas",
@@ -178,7 +178,7 @@ export const projects: Project[] = [
       "A documentação descreve catálogo, estoque, manutenção, equipe e pedidos. Demo pública não confirmada; a demonstração local usa dados fictícios e não deve expor credenciais seed ou configuração de storage.",
     selected: true,
     published: false,
-    links: [{ label: "Repositório", href: "https://github.com/woragis/festas" }],
+    links: [{ label: "Abrir prévia", href: "https://festas.jezreel.dev" }, { label: "Repositório", href: "https://github.com/woragis/festas" }],
   },
   {
     slug: "lingo",
@@ -197,7 +197,7 @@ export const projects: Project[] = [
       "A documentação deixa explícito que IA e reconhecimento de fala podem operar em modo simulado no lab. A voz real depende de configuração do worker de transcrição; conversa em tempo real é roadmap.",
     selected: true,
     published: false,
-    links: [{ label: "Repositório", href: "https://github.com/woragis/lingo" }],
+    links: [{ label: "Abrir prévia", href: "https://lingo.jezreel.dev" }, { label: "Repositório", href: "https://github.com/woragis/lingo" }],
   },
   {
     slug: "praxis",
@@ -216,7 +216,7 @@ export const projects: Project[] = [
       "O repositório documenta fluxos de aprendizagem, app web e cliente Flutter, além de testes unitários, smoke e E2E. O preview e os gates operacionais de produção ainda precisam ser validados antes de apresentar o produto como lançamento ativo.",
     selected: true,
     published: false,
-    links: [{ label: "Repositório", href: "https://github.com/woragis/mimo" }],
+    links: [{ label: "Abrir prévia", href: "https://praxis.jezreel.dev" }, { label: "Repositório", href: "https://github.com/woragis/mimo" }],
   },
   {
     slug: "gaudivo",
@@ -295,6 +295,7 @@ export const projects: Project[] = [
   },
   {
     slug: "fitness-progress",
+    links: [{ label: "Abrir prévia", href: "https://vigalis.jezreel.dev" }],
     title: "Plataforma de treino e progresso",
     eyebrow: "Produto em laboratório · fitness",
     summary:
@@ -365,7 +366,7 @@ export const projects: Project[] = [
       "Case em revisão para distinguir Parties do Festas. O checkout está em detached HEAD; a página inicial web e o README mobile ainda parecem scaffolds, e os fluxos entre inventário, evento e pagamento precisam ser validados antes de apresentar o produto como funcional.",
     selected: true,
     published: false,
-    links: [{ label: "Repositório", href: "https://github.com/woragis/parties" }],
+    links: [{ label: "Abrir prévia", href: "https://parties.jezreel.dev" }, { label: "Repositório", href: "https://github.com/woragis/parties" }],
   },
   {
     slug: "domains-finder",
@@ -443,6 +444,7 @@ export const projects: Project[] = [
   },
   {
     slug: "pokemon-center",
+    links: [{ label: "Abrir prévia", href: "https://pokemoncenter.jezreel.dev" }, { label: "Poke-Chief", href: "https://pokechief.jezreel.dev" }, { label: "Poke-Friend", href: "https://pokefriend.jezreel.dev" }],
     title: "Pokémon Center · em validação",
     eyebrow: "Ecossistema de fã · WIP",
     summary:
@@ -499,6 +501,7 @@ export const projects: Project[] = [
   },
   {
     slug: "anime-ai-chat",
+    links: [{ label: "Abrir prévia", href: "https://anime.jezreel.dev" }],
     title: "Anime AI Chat · conceito",
     eyebrow: "Ideia de produto · IA conversacional",
     summary:
@@ -588,7 +591,7 @@ export const projects: Project[] = [
       "O estudo de caso deve ficar distinto do ENEM Study: Testmaster é o fluxo de PDF e flashcards; ENEM Study é a plataforma mais ampla. Os detalhes de modelo, limites e fallback ainda precisam ser conferidos na versão demonstrada.",
     selected: true,
     published: false,
-    links: [{ label: "Repositório", href: "https://github.com/woragis/testmaster" }],
+    links: [{ label: "Abrir prévia", href: "https://testmaster.jezreel.dev" }, { label: "Repositório", href: "https://github.com/woragis/testmaster" }],
   },
   {
     slug: "dotfiles-arch-linux",
