@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-export const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://woragis.com";
+export const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://jezreel.dev";
 
 export function absoluteUrl(path: string) {
   return new URL(path, siteUrl).toString();
