@@ -1,4 +1,5 @@
 import projectCuration from "@/content/project-curation.json";
+import { publico } from "@/content/publico";
 
 export const site = {
   name: "Jezreel de Andrade",
@@ -28,6 +29,8 @@ export type Project = {
   outcome: string;
   selected: boolean;
   published: boolean;
+  /** usa o texto curto de publico.ts no lugar do estudo de caso */
+  plain?: boolean;
   links?: { label: string; href: string }[];
   media?: ProjectMediaSet;
   galleries?: ProjectGallery[];
@@ -81,7 +84,7 @@ export type ProjectStoryBlock =
   | { type: "gallery"; id: string; galleryId: string; layout?: "inset" | "full" }
   | { type: "callout"; id: string; title: string; body: string; tone?: "note" | "result" };
 
-export const projects: Project[] = [
+const baseProjects: Project[] = [
   {
     slug: "weatherly",
     title: "Weatherly",
@@ -440,7 +443,7 @@ export const projects: Project[] = [
   },
   {
     slug: "pokemon-center",
-    links: [{ label: "Abrir prévia", href: "https://pokemoncenter.jezreel.dev" }, { label: "Poke-Chief", href: "https://pokechief.jezreel.dev" }, { label: "Poke-Friend", href: "https://pokefriend.jezreel.dev" }],
+    links: [{ label: "Abrir prévia", href: "https://pokemoncenter.jezreel.dev" }, { label: "Poke-Chief", href: "https://pokechief.jezreel.dev" }, ],
     title: "Pokémon Center · em validação",
     eyebrow: "Ecossistema de fã · WIP",
     summary:
@@ -619,6 +622,10 @@ export const projects: Project[] = [
     ],
   },
 ];
+
+export const projects: Project[] = baseProjects.map((project) =>
+  publico[project.slug] ? { ...project, ...publico[project.slug], published: true, plain: true } : project,
+);
 
 export type Article = {
   slug: string;
