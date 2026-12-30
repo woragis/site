@@ -4,7 +4,7 @@ export const demos: Record<string, { note: string }> = {
   festas: { note: "Do pedido do cliente à manutenção das peças. Gravado em ambiente local, com dados fictícios." },
   lingo: { note: "Prévia das páginas públicas." },
   praxis: { note: "Prévia das páginas públicas." },
-  "enem-study": { note: "Prévia das páginas públicas." },
+  "enem-study": { note: "Cartões, questões reais do ENEM, simulado e progresso. Gravado em ambiente local; os recursos de IA não aparecem." },
   scholar: { note: "Páginas públicas e aula de prévia, com um curso de exemplo." },
   gaudivo: { note: "Páginas públicas; o cadastro ainda está fechado." },
   weatherly: { note: "O app em uso." },
