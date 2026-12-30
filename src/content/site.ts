@@ -253,6 +253,7 @@ export const projects: Project[] = [
       "O repositório documenta o fluxo de curso, preview e player, além de uma integração de cobrança cuja operação real exige configuração do Platform Core e Stripe. A página de currículo próprio e o soft-launch ainda precisam ser validados antes de apresentar o serviço como lançado.",
     selected: true,
     published: false,
+    links: [{ label: "Abrir prévia", href: "https://aulaminha.jezreel.dev" }],
   },
   {
     slug: "consultorio-nutricional",
