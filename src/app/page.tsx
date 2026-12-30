@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArticleCard } from "@/components/article-card";
 import { EmptyState } from "@/components/empty-state";
@@ -5,7 +6,10 @@ import { ProjectCard } from "@/components/project-card";
 import { SectionHeading } from "@/components/section-heading";
 import { FileOrganizerSpotlight } from "@/components/file-organizer-spotlight";
 import { HomeProjectCarousel } from "@/components/home-project-carousel";
+import { jsonLd, siteUrl } from "@/lib/seo";
 import { experience, homeHeroProjects, homeProjects, publishedArticles, site, skills } from "@/content/site";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 export default function HomePage() {
   const projectItems = homeProjects;
@@ -13,6 +17,7 @@ export default function HomePage() {
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd({ "@context": "https://schema.org", "@type": "Person", name: site.name, jobTitle: site.role, url: siteUrl, sameAs: site.links.map((link) => link.href) })} />
       <section className="hero page-shell" aria-labelledby="hero-title">
         <div className="hero__copy">
           <p className="eyebrow"><span className="status-dot" />{site.location}</p>
