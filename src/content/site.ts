@@ -238,7 +238,7 @@ export const projects: Project[] = [
   },
   {
     slug: "scholar",
-    title: "Scholar",
+    title: "Aula Minha",
     eyebrow: "Edtech · cursos autorais",
     summary:
       "Plataforma B2C para publicar uma trilha de curso, oferecer aulas de preview e acompanhar o estudo de alunos matriculados.",
@@ -248,7 +248,7 @@ export const projects: Project[] = [
     context:
       "Uma pessoa autora precisa publicar uma trilha organizada e permitir que estudantes conheçam parte do conteúdo antes de decidir pelo acesso completo.",
     approach:
-      "Scholar separa o papel de administração do curso e o de estudante: autoria organiza cursos, módulos e aulas; o catálogo oferece preview, e a área de estudo registra progresso, notas e acesso conforme a matrícula.",
+      "Aula Minha separa o papel de administração do curso e o de estudante: autoria organiza cursos, módulos e aulas; o catálogo oferece preview, e a área de estudo registra progresso, notas e acesso conforme a matrícula.",
     outcome:
       "O repositório documenta o fluxo de curso, preview e player, além de uma integração de cobrança cuja operação real exige configuração do Platform Core e Stripe. A página de currículo próprio e o soft-launch ainda precisam ser validados antes de apresentar o serviço como lançado.",
     selected: true,
