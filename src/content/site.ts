@@ -200,7 +200,7 @@ export const projects: Project[] = [
   },
   {
     slug: "praxis",
-    title: "Praxis",
+    title: "Mão no Código",
     eyebrow: "Edtech · programação",
     summary:
       "Ambiente de aprendizagem de programação com lições curtas, projetos guiados, memória de habilidades e mentor.",
@@ -210,12 +210,12 @@ export const projects: Project[] = [
     context:
       "Aprender programação pede mais do que assistir a conteúdo: é preciso escrever código, praticar conceitos e voltar às habilidades que ainda não se consolidaram.",
     approach:
-      "Praxis organiza a experiência em lições, projetos guiados e revisão de habilidades. O app inclui um mentor cuja execução real depende do Platform Core e de configuração de IA; o laboratório pode usar respostas simuladas.",
+      "Mão no Código organiza a experiência em lições, projetos guiados e revisão de habilidades. O app inclui um mentor cuja execução real depende do Platform Core e de configuração de IA; o laboratório pode usar respostas simuladas.",
     outcome:
       "O repositório documenta fluxos de aprendizagem, app web e cliente Flutter, além de testes unitários, smoke e E2E. O preview e os gates operacionais de produção ainda precisam ser validados antes de apresentar o produto como lançamento ativo.",
     selected: true,
     published: false,
-    links: [{ label: "Abrir prévia", href: "https://praxis.jezreel.dev" }],
+    links: [{ label: "Abrir prévia", href: "https://maonocodigo.jezreel.dev" }],
   },
   {
     slug: "gaudivo",
