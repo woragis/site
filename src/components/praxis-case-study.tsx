@@ -1,5 +1,5 @@
 function PraxisLearningMap() {
-  return <figure className="learning-map" aria-label="Diagrama estático do ciclo de aprendizagem Praxis">
+  return <figure className="learning-map" aria-label="Diagrama estático do ciclo de aprendizagem Mão no Código">
     <div><small>01 · COMPREENDER</small><b>Lição curta</b><span>um conceito por vez</span></div><i>→</i>
     <div><small>02 · PRATICAR</small><b>Projeto guiado</b><span>escrever código</span></div><i>→</i>
     <div><small>03 · CONSOLIDAR</small><b>Skills Memory</b><span>revisão no momento certo</span></div>
@@ -9,7 +9,7 @@ function PraxisLearningMap() {
 
 export function PraxisCaseStudy() {
   return <div className="learning-case praxis-case">
-    <section className="learning-case__intro"><p className="eyebrow">CASE / APRENDER PROGRAMAÇÃO</p><h2>Aprender a programar exige colocar as mãos no código.</h2><p>Praxis estrutura o estudo como um percurso entre entender uma ideia, aplicá-la em um projeto e revisitar as habilidades praticadas. A proposta é dar contexto para cada exercício e tornar visível o progresso que costuma ficar escondido entre aulas concluídas.</p><p className="learning-case__note">Case baseado no repositório e no README. A experiência web e o cliente Flutter estão no código; preview publicado e operação de produção não foram validados.</p></section>
+    <section className="learning-case__intro"><p className="eyebrow">CASE / APRENDER PROGRAMAÇÃO</p><h2>Aprender a programar exige colocar as mãos no código.</h2><p>Mão no Código estrutura o estudo como um percurso entre entender uma ideia, aplicá-la em um projeto e revisitar as habilidades praticadas. A proposta é dar contexto para cada exercício e tornar visível o progresso que costuma ficar escondido entre aulas concluídas.</p><p className="learning-case__note">Case baseado no repositório e no README. A experiência web e o cliente Flutter estão no código; preview publicado e operação de produção não foram validados.</p></section>
     <section className="learning-case__hero"><div><p className="eyebrow">CICLO DE APRENDIZAGEM</p><h2>Da ideia à prática e de volta à memória.</h2><p>As etapas se complementam: a lição apresenta o conceito, o projeto pede que a pessoa o use e a revisão ajuda a manter habilidades importantes disponíveis.</p></div><PraxisLearningMap /></section>
     <div className="learning-case__story">
       <section><p className="eyebrow">01 / Lições curtas</p><div><h2>Um conceito precisa caber numa sessão de estudo.</h2><p>O formato de lições curtas favorece uma sequência gradual. Em vez de concentrar todo o conteúdo numa página longa, a pessoa avança por unidades menores e pode retomar o percurso pelo estado de progresso.</p><p>O objetivo pedagógico é conectar a explicação ao próximo passo prático, para que aprender um conceito não termine apenas em marcar uma aula como concluída.</p></div><div className="praxis-lesson"><small>LIÇÃO · FUNDAMENTOS</small><b>Separar responsabilidades</b><span>Conceito → exemplo → exercício</span><em>Próximo: projeto guiado</em></div></section>
