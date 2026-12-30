@@ -181,22 +181,22 @@ export const projects: Project[] = [
   },
   {
     slug: "lingo",
-    title: "Lingo",
+    title: "Ficou na Mente",
     eyebrow: "Projeto exploratório · idiomas",
     summary:
       "Protótipo de aprendizagem de idiomas usado para explorar lições, exercícios e revisão espaçada com FSRS.",
     scope: "Protótipo · web + Flutter",
     role: "Exploração de produto e engenharia",
-    stack: ["Next.js", "TypeScript", "Flutter", "Redis", "PostgreSQL", "FSRS", "Platform Core"],
+    stack: ["Next.js", "TypeScript", "Go", "PostgreSQL", "Flutter", "FSRS"],
     context:
       "O projeto explora como organizar sessões curtas de idiomas e ajudar a pessoa a retomar conteúdos estudados ao longo do tempo.",
     approach:
-      "O app Next.js e o cliente Flutter usam o domínio do Lingo; serviços compartilhados do Platform Core fazem a fronteira com jobs e workers Python. O protótipo documenta formatos de exercício e revisão, além de distinguir modos de lab, integrações configuradas e ideias futuras.",
+      "O app Next.js e o cliente Flutter usam a mesma API própria em Go, com PostgreSQL; um estúdio em React cuida do conteúdo editorial. O protótipo documenta formatos de exercício e revisão, além de distinguir modos de lab, integrações configuradas e ideias futuras.",
     outcome:
-      "A documentação deixa explícito que IA e reconhecimento de fala podem operar em modo simulado no lab. A voz real depende de configuração do worker de transcrição; conversa em tempo real é roadmap.",
+      "A documentação deixa explícito que IA e reconhecimento de fala podem operar em modo simulado no lab. A transcrição de voz real depende de um provedor de IA configurado; conversa em tempo real é roadmap.",
     selected: true,
     published: false,
-    links: [{ label: "Abrir prévia", href: "https://lingo.jezreel.dev" }],
+    links: [{ label: "Abrir prévia", href: "https://ficounamente.jezreel.dev" }],
   },
   {
     slug: "praxis",
