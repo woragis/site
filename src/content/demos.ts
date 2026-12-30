@@ -6,7 +6,7 @@ export const demos: Record<string, { note: string }> = {
   praxis: { note: "Lição com código, revisão espaçada, projeto guiado, mentor e progresso. Gravado em ambiente local com dados de exemplo; a correção e o mentor usam respostas simuladas." },
   "enem-study": { note: "Cartões, questões reais do ENEM, simulado e progresso. Gravado em ambiente local; os recursos de IA não aparecem." },
   scholar: { note: "Trilha, aula com notas no momento do vídeo, painel, planos e área do professor. Gravado em ambiente local; o vídeo da aula é um exemplo próprio e os recursos de IA não aparecem." },
-  gaudivo: { note: "Páginas públicas; o cadastro ainda está fechado." },
+  gaudivo: { note: "Personalização da trilha, lição com correção, revisão espaçada, plano e preços. Gravado em ambiente local com dados de exemplo; o cadastro segue fechado na demonstração pública." },
   weatherly: { note: "Busca, previsão, radar, cidades favoritas, alertas e unidades, com dados reais do dia da gravação." },
   "treino-pessoal": { note: "Plano da semana, ficha dos exercícios, registro de séries com descanso e gráficos de evolução. Dados de exemplo, não são medidas reais." },
 };
