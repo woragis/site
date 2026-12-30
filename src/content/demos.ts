@@ -8,5 +8,5 @@ export const demos: Record<string, { note: string }> = {
   scholar: { note: "Páginas públicas e aula de prévia, com um curso de exemplo." },
   gaudivo: { note: "Páginas públicas; o cadastro ainda está fechado." },
   weatherly: { note: "Busca, previsão, radar, cidades favoritas, alertas e unidades, com dados reais do dia da gravação." },
-  "treino-pessoal": { note: "O app em uso." },
+  "treino-pessoal": { note: "Plano da semana, ficha dos exercícios, registro de séries com descanso e gráficos de evolução. Dados de exemplo, não são medidas reais." },
 };
