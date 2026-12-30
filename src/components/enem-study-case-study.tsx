@@ -11,7 +11,7 @@ export function EnemStudyCaseStudy() {
       <section className="enem-study-case__intro">
         <p className="eyebrow"><span>CASE / EDTECH</span> ESTADO DO PROJETO · EM REVISÃO</p>
         <h2>Estudar para uma prova extensa pede mais do que acumular conteúdo.</h2>
-        <p>O ENEM Study é uma plataforma de preparação que reúne materiais, revisão, questões e simulados em experiências web e mobile. A proposta é conectar essas ferramentas em percursos de estudo: o conteúdo pode virar perguntas, as perguntas podem voltar em revisões e a prática pode revelar o que merece atenção.</p>
+        <p>O Revisa e Passa é uma plataforma de preparação que reúne materiais, revisão, questões e simulados em experiências web e mobile. A proposta é conectar essas ferramentas em percursos de estudo: o conteúdo pode virar perguntas, as perguntas podem voltar em revisões e a prática pode revelar o que merece atenção.</p>
         <p>Este case conta o que o código já organiza e onde ainda há trabalho de produto e validação. Os diagramas são ilustrações editoriais; não são capturas do aplicativo nem evidência de que um serviço externo está conectado.</p>
       </section>
 
@@ -27,7 +27,7 @@ export function EnemStudyCaseStudy() {
             <div>
               <h2>Uma preparação longa se fragmenta com facilidade.</h2>
               <p>Materiais em um lugar, anotações em outro, listas de exercícios em outro: é fácil passar mais tempo organizando a preparação do que entendendo o que já foi aprendido. Para uma prova com muitas áreas, também não basta terminar uma aula ou abrir um PDF. A pessoa precisa voltar aos conceitos, testar se consegue recuperá-los e encontrar espaço para praticar.</p>
-              <p>O ENEM Study reúne esses momentos no mesmo produto. A ambição é dar continuidade ao estudo: começar com um material, transformá-lo em unidades menores de revisão e alternar lembrança ativa com resolução de questões. Esse percurso é o eixo do case; não significa que cada etapa já esteja pronta para uso público.</p>
+              <p>O Revisa e Passa reúne esses momentos no mesmo produto. A ambição é dar continuidade ao estudo: começar com um material, transformá-lo em unidades menores de revisão e alternar lembrança ativa com resolução de questões. Esse percurso é o eixo do case; não significa que cada etapa já esteja pronta para uso público.</p>
             </div>
           </div>
         </section>
