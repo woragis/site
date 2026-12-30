@@ -2399,3 +2399,10 @@ html[data-theme="atelier"] .articles-collection .article-card__cover { width: 10
   .prateleira-sale-confirm { opacity: 1; transform: none; }
   .prateleira-scene--lots .prateleira-scene__stock-result { border-color: var(--color-accent); transform: none; }
 }
+
+.demo-video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top center; background: #111; }
+.demo-video--card { position: absolute; inset: 0; height: 100%; aspect-ratio: auto; }
+.demo-figure { margin: 2rem 0 3rem; }
+.demo-figure figcaption { margin-top: .6rem; font-size: .875rem; opacity: .7; }
+.project-card__visual:has(.demo-video) { min-height: 0; aspect-ratio: 16 / 9; }
+.project-card__visual:has(.demo-video)::before, .project-card__visual:has(.demo-video)::after { content: none; }
