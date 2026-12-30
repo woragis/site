@@ -143,7 +143,7 @@ export const projects: Project[] = [
   },
   {
     slug: "enem-study",
-    title: "ENEM Study",
+    title: "Revisa e Passa",
     eyebrow: "Edtech · ENEM",
     summary:
       "Plataforma em desenvolvimento para organizar materiais, flashcards, revisão espaçada e prática para o ENEM.",
@@ -158,7 +158,7 @@ export const projects: Project[] = [
       "O case descreve o estado atual do código, não um lançamento concluído. O ambiente local usa IA demonstrativa por padrão; a correção de redação, o tutor e a cobertura do banco de questões precisam de validação antes de serem apresentados como recursos prontos.",
     selected: true,
     published: false,
-    links: [{ label: "Abrir prévia", href: "https://enem.jezreel.dev" }],
+    links: [{ label: "Abrir prévia", href: "https://revisaepassa.jezreel.dev" }],
   },
   {
     slug: "festas",
@@ -578,7 +578,7 @@ export const projects: Project[] = [
     approach:
       "O README descreve upload e análise de PDF, geração assistida por Gemini, modo de estudo, exportação JSON e tratamento de limites de provedores com retentativas e fallback.",
     outcome:
-      "O estudo de caso deve ficar distinto do ENEM Study: Testmaster é o fluxo de PDF e flashcards; ENEM Study é a plataforma mais ampla. Os detalhes de modelo, limites e fallback ainda precisam ser conferidos na versão demonstrada.",
+      "O estudo de caso deve ficar distinto do Revisa e Passa: Testmaster é o fluxo de PDF e flashcards; Revisa e Passa é a plataforma mais ampla. Os detalhes de modelo, limites e fallback ainda precisam ser conferidos na versão demonstrada.",
     selected: true,
     published: false,
     links: [{ label: "Abrir demo (somente leitura)", href: "https://testmaster.jezreel.dev" }],
