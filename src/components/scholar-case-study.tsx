@@ -1,5 +1,5 @@
 function ScholarCourseFlow() {
-  return <figure className="case-flow" aria-label="Diagrama estático do percurso de autoria, preview e estudo no Scholar">
+  return <figure className="case-flow" aria-label="Diagrama estático do percurso de autoria, preview e estudo na Aula Minha">
     <div><small>AUTORIA</small><b>Curso + módulos</b><span>organizar e publicar aulas</span></div><i>→</i>
     <div><small>CATÁLOGO</small><b>Preview aberto</b><span>conhecer a trilha</span></div><i>→</i>
     <div><small>ESTUDANTE</small><b>Player + progresso</b><span>acesso conforme matrícula</span></div>
@@ -9,7 +9,7 @@ function ScholarCourseFlow() {
 
 export function ScholarCaseStudy() {
   return <div className="portfolio-case scholar-case">
-    <section className="portfolio-case__intro"><p className="eyebrow">CASE / CURSOS AUTORAIS</p><h2>Uma pessoa publica a trilha. Estudantes aprendem no próprio ritmo.</h2><p>Scholar é um produto B2C para autoria e estudo de cursos. O modelo começa com uma trilha publicada por uma pessoa autora: estudantes podem conhecer aulas de preview e continuar o percurso conforme o acesso liberado.</p><p className="portfolio-case__note">O repositório descreve um produto web com cliente mobile Flutter. Cobrança real, conteúdo autoral final e operação em produção precisam de validação antes de divulgar como serviço lançado.</p></section>
+    <section className="portfolio-case__intro"><p className="eyebrow">CASE / CURSOS AUTORAIS</p><h2>Uma pessoa publica a trilha. Estudantes aprendem no próprio ritmo.</h2><p>Aula Minha é um produto B2C para autoria e estudo de cursos. O modelo começa com uma trilha publicada por uma pessoa autora: estudantes podem conhecer aulas de preview e continuar o percurso conforme o acesso liberado.</p><p className="portfolio-case__note">O repositório descreve um produto web com cliente mobile Flutter. Cobrança real, conteúdo autoral final e operação em produção precisam de validação antes de divulgar como serviço lançado.</p></section>
     <section className="portfolio-case__hero"><div><p className="eyebrow">UM MODELO DE CURSO, DOIS PAPÉIS</p><h2>Publicar conteúdo e aprender são jornadas conectadas.</h2><p>O espaço de administração permite estruturar e publicar cursos. Para o estudante, catálogo, preview, acesso e progresso compõem um caminho contínuo.</p></div><ScholarCourseFlow /></section>
     <div className="portfolio-case__story">
       <section><p className="eyebrow">01 / Publicação da trilha</p><div><h2>O curso precisa ter uma estrutura clara antes de chegar ao aluno.</h2><p>O painel administrativo organiza curso, módulos e aulas. Essa hierarquia dá forma ao conteúdo e permite definir quais lições estão abertas como preview.</p><p>O repositório documenta operações de criação e edição para autoria. O conteúdo demonstrado deve ser próprio e revisado antes de qualquer apresentação pública.</p></div><div className="scholar-outline"><small>TRILHA · EXEMPLO EDITORIAL</small><b>Fundamentos de APIs</b><span>01 · Conceitos e contratos <em>preview</em></span><span>02 · Modelagem de recursos <em>preview</em></span><span>03 · Autenticação <em>acesso completo</em></span></div></section>
