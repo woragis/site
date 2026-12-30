@@ -1,0 +1,7 @@
+.media-admin { display: grid; gap: 1rem; padding-block: 2rem 4rem; }
+.media-admin section { display: grid; gap: .75rem; border-top: 1px solid currentColor; padding-top: 1rem; }
+.media-admin select, .media-admin textarea, .media-admin button { font: inherit; padding: .6rem .8rem; }
+.media-admin textarea { min-height: 14rem; width: 100%; line-height: 1.6; }
+.media-admin button { cursor: pointer; justify-self: start; }
+.media-admin button:disabled { cursor: not-allowed; opacity: .5; }
+.media-admin video { width: 100%; max-width: 48rem; }
