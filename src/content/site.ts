@@ -124,7 +124,7 @@ export const projects: Project[] = [
   },
   {
     slug: "prateleira",
-    title: "Prateleira",
+    title: "Dono da Venda",
     eyebrow: "SaaS · varejo",
     summary:
       "Sistema de gestão para mercadinhos que reúne estoque por lote, vendas no PDV e diferentes papéis de equipe.",
@@ -139,7 +139,7 @@ export const projects: Project[] = [
       "A documentação delimita o escopo atual: emissão fiscal e integração TEF ficam fora do produto. A demonstração deve usar dados fictícios e não exibir as contas seed documentadas no README.",
     selected: true,
     published: false,
-    links: [{ label: "Abrir demo (dono@prateleira.app · demo1234)", href: "https://prateleira.jezreel.dev" }, { label: "Repositório", href: "https://github.com/woragis/prateleira" }],
+    links: [{ label: "Abrir demo (dono@donodavenda.app · demo1234)", href: "https://donodavenda.jezreel.dev" }, { label: "Repositório", href: "https://github.com/BrynarAI/saas-prateleira" }],
   },
   {
     slug: "enem-study",
@@ -3791,16 +3791,16 @@ export const articles: Article[] = [
   {
     slug: "dinheiro-em-centavos",
     title: "Por que armazenar dinheiro em centavos",
-    category: "Backend · Prateleira",
+    category: "Backend · Dono da Venda",
     summary:
       "Uma regra de modelagem simples para evitar imprecisão em valores monetários e manter consistência entre banco, aplicação e pagamentos.",
     readingTime: "4 min",
     projectSlugs: ["prateleira"],
     content: [
-      "Na Prateleira, valores monetários são representados como inteiros em centavos. R$ 12,90 vira 1290. Isso evita depender de aritmética binária de ponto flutuante para somas e cálculos de margem.",
+      "No Dono da Venda, valores monetários são representados como inteiros em centavos. R$ 12,90 vira 1290. Isso evita depender de aritmética binária de ponto flutuante para somas e cálculos de margem.",
       "A interface continua recebendo e mostrando valores em reais. Na fronteira da aplicação, a entrada é convertida para centavos; na saída, `Intl.NumberFormat` formata o valor para pt-BR. Assim, a representação de apresentação fica separada da representação usada nos cálculos.",
       "A margem também pode ser calculada a partir dos inteiros, no momento em que for necessária. Isso mantém o valor derivado ligado ao custo e ao preço atuais, em vez de armazenar uma margem que pode ficar desatualizada.",
-      "O post de origem descreve essa decisão para o domínio da Prateleira. Política de arredondamento, precisão de descontos e regras fiscais precisam ser tratadas conforme os requisitos de cada produto.",
+      "O post de origem descreve essa decisão para o domínio do Dono da Venda. Política de arredondamento, precisão de descontos e regras fiscais precisam ser tratadas conforme os requisitos de cada produto.",
     ],
     selected: true,
     published: false,
