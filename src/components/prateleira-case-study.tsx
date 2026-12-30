@@ -37,7 +37,7 @@ export function PrateleiraCaseStudy() {
     <section className="prateleira-case__intro">
       <p className="eyebrow"><span>CASE / VAREJO</span> PRODUTO · GESTÃO DE MERCADINHO</p>
       <h2>Uma venda no caixa começa muito antes de passar pelo caixa.</h2>
-      <p>O Prateleira conecta catálogo, estoque por lotes, equipe e ponto de venda em uma aplicação para pequenos mercados. O case acompanha uma venda simples para mostrar como uma ação cotidiana atravessa o domínio do produto: escolher itens, definir a forma de pagamento, registrar a venda e atualizar os lotes que sustentam aquele estoque.</p>
+      <p>O Dono da Venda conecta catálogo, estoque por lotes, equipe e ponto de venda em uma aplicação para pequenos mercados. O case acompanha uma venda simples para mostrar como uma ação cotidiana atravessa o domínio do produto: escolher itens, definir a forma de pagamento, registrar a venda e atualizar os lotes que sustentam aquele estoque.</p>
       <p className="prateleira-case__note">As cenas desta página são ilustrações editoriais com dados fictícios. Elas explicam comportamentos representados no código; não são capturas de uma sessão real nem integração com um caixa físico.</p>
     </section>
 
@@ -54,7 +54,7 @@ export function PrateleiraCaseStudy() {
 
     <div className="prateleira-story">
       <section className="prateleira-section">
-        <p className="eyebrow"><span>01</span> / O problema operacional</p><div className="prateleira-section__content"><div><h2>Um número de estoque não conta a história inteira.</h2><p>Para um mercado, saber que existem trinta unidades de um produto é só parte da resposta. As unidades podem ter chegado em momentos diferentes, ter custos distintos e estar associadas a datas de validade diferentes. Se o sistema guarda apenas um total agregado, detalhes importantes da operação desaparecem.</p><p>O Prateleira modela o estoque em lotes ligados ao produto. Cada lote registra quantidade, custo e, quando informado, validade. A visão resumida pode somar as unidades disponíveis; a estrutura preserva os lotes por trás desse total.</p></div><MiniScene kind="lots" label="Animação ilustrativa de estoque agregado em dois lotes e baixa de cinco unidades do lote com validade mais próxima." /></div>
+        <p className="eyebrow"><span>01</span> / O problema operacional</p><div className="prateleira-section__content"><div><h2>Um número de estoque não conta a história inteira.</h2><p>Para um mercado, saber que existem trinta unidades de um produto é só parte da resposta. As unidades podem ter chegado em momentos diferentes, ter custos distintos e estar associadas a datas de validade diferentes. Se o sistema guarda apenas um total agregado, detalhes importantes da operação desaparecem.</p><p>O Dono da Venda modela o estoque em lotes ligados ao produto. Cada lote registra quantidade, custo e, quando informado, validade. A visão resumida pode somar as unidades disponíveis; a estrutura preserva os lotes por trás desse total.</p></div><MiniScene kind="lots" label="Animação ilustrativa de estoque agregado em dois lotes e baixa de cinco unidades do lote com validade mais próxima." /></div>
       </section>
 
       <section className="prateleira-section">
