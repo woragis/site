@@ -2,7 +2,7 @@
 export const demos: Record<string, { note: string }> = {
   prateleira: { note: "O app em uso, do caixa ao estoque. Gravado em ambiente local, com dados fictícios." },
   festas: { note: "Do pedido do cliente à manutenção das peças. Gravado em ambiente local, com dados fictícios." },
-  lingo: { note: "Prévia das páginas públicas." },
+  lingo: { note: "Sessão do dia, lição, revisão espaçada, trilhas, decks e progresso. Gravado em ambiente local com dados de exemplo." },
   praxis: { note: "Prévia das páginas públicas." },
   "enem-study": { note: "Cartões, questões reais do ENEM, simulado e progresso. Gravado em ambiente local; os recursos de IA não aparecem." },
   scholar: { note: "Páginas públicas e aula de prévia, com um curso de exemplo." },
