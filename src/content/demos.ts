@@ -7,6 +7,6 @@ export const demos: Record<string, { note: string }> = {
   "enem-study": { note: "Cartões, questões reais do ENEM, simulado e progresso. Gravado em ambiente local; os recursos de IA não aparecem." },
   scholar: { note: "Páginas públicas e aula de prévia, com um curso de exemplo." },
   gaudivo: { note: "Páginas públicas; o cadastro ainda está fechado." },
-  weatherly: { note: "O app em uso." },
+  weatherly: { note: "Busca, previsão, radar, cidades favoritas, alertas e unidades, com dados reais do dia da gravação." },
   "treino-pessoal": { note: "O app em uso." },
 };
