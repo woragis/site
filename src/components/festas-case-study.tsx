@@ -28,7 +28,7 @@ function RentalOrderRecord() {
 
 function PaymentLayers() {
   return <figure className="festas-payment-layers" aria-label="Separação entre cobrança da assinatura SaaS e pagamento de um aluguel">
-    <div><small>ASSINATURA DO SOFTWARE</small><b>Locadora → plano Festas</b><span>Stripe Checkout · subscription</span></div>
+    <div><small>ASSINATURA DO SOFTWARE</small><b>Locadora → plano Festa na Agenda</b><span>Stripe Checkout · subscription</span></div>
     <i>≠</i>
     <div><small>PAGAMENTO DO ALUGUEL</small><b>Cliente → pedido da festa</b><span>Stripe Checkout · payment</span></div>
     <figcaption>Dois objetivos de cobrança, ambos condicionados à configuração do Stripe.</figcaption>
@@ -40,8 +40,8 @@ export function FestasCaseStudy() {
     <section className="festas-case__intro">
       <p className="eyebrow"><span>CASE / LOCAÇÃO</span> PRODUTO · VAREJO DE EVENTOS</p>
       <h2>Alugar uma cadeira envolve catálogo, unidade física e uma data.</h2>
-      <p>Festas é uma aplicação para locadoras de itens de evento. A área administrativa acompanha catálogo, inventário, clientes, reservas e manutenção; uma vitrine pública permite que clientes escolham data e itens para enviar um pedido.</p>
-      <p className="festas-case__note">As telas desta página são diagramas editoriais com dados inventados. Não são imagens de uma demonstração pública; o repositório documenta uma execução local.</p>
+      <p>Festa na Agenda é uma aplicação para locadoras de itens de evento. A área administrativa acompanha catálogo, inventário, clientes, reservas e manutenção; uma vitrine pública permite que clientes escolham data e itens para enviar um pedido.</p>
+      <p className="festas-case__note">As telas desta página são diagramas editoriais com dados inventados. Elas não são capturas; a demonstração pública, somente leitura, está no link acima.</p>
     </section>
 
     <section className="festas-case__hero">
@@ -67,10 +67,10 @@ export function FestasCaseStudy() {
       </section>
 
       <section className="festas-section">
-        <p className="eyebrow"><span>05</span> / Dois fluxos de cobrança</p><div className="festas-section__content"><div><h2>A assinatura da locadora e o pagamento do aluguel não são a mesma transação.</h2><p>O produto tem uma área de billing para a locadora assinar o serviço e um fluxo de pagamento do aluguel associado a um pedido de festa. O código diferencia a assinatura SaaS de uma sessão única de Checkout para a locação; o webhook também identifica o evento de pagamento do aluguel por metadata.</p><p>Esses caminhos dependem das chaves, preços e webhooks do Stripe estarem configurados. O repositório descreve execução local e não confirma uma vitrine pública disponível; portanto o case não apresenta uma URL de demonstração.</p></div><PaymentLayers /></div>
+        <p className="eyebrow"><span>05</span> / Dois fluxos de cobrança</p><div className="festas-section__content"><div><h2>A assinatura da locadora e o pagamento do aluguel não são a mesma transação.</h2><p>O produto tem uma área de billing para a locadora assinar o serviço e um fluxo de pagamento do aluguel associado a um pedido de festa. O código diferencia a assinatura SaaS de uma sessão única de Checkout para a locação; o webhook também identifica o evento de pagamento do aluguel por metadata.</p><p>Esses caminhos dependem das chaves, preços e webhooks do Stripe estarem configurados. Na demonstração pública o Stripe não está configurado, então não há pagamento.</p></div><PaymentLayers /></div>
       </section>
 
-      <section className="festas-close"><p className="eyebrow"><span>06</span> / Escopo demonstrável</p><h2>O case acompanha a locação sem prometer estoque infalível.</h2><div className="festas-close__grid"><p><strong>Incluído no produto.</strong><br />Catálogo, unidades identificáveis, disponibilidade por período, pedidos, atribuições, pagamentos e registros de manutenção.</p><p><strong>Dependente de ambiente.</strong><br />Checkout do Stripe e imagens no MinIO/S3 exigem configuração local ou de produção.</p><p><strong>Antes de divulgar.</strong><br />Validar a reserva em execução, revisar concorrência de solicitações e usar dados inteiramente fictícios.</p></div><p className="festas-case__note">Estudo de caso em revisão. O README inclui uma conta seed local; credenciais e dados de exemplo não aparecem nesta página.</p></section>
+      <section className="festas-close"><p className="eyebrow"><span>06</span> / Escopo demonstrável</p><h2>O case acompanha a locação sem prometer estoque infalível.</h2><div className="festas-close__grid"><p><strong>Incluído no produto.</strong><br />Catálogo, unidades identificáveis, disponibilidade por período, pedidos, atribuições, pagamentos e registros de manutenção.</p><p><strong>Dependente de ambiente.</strong><br />Checkout do Stripe e imagens no MinIO/S3 exigem configuração local ou de produção.</p><p><strong>Antes de vender.</strong><br />Validar a reserva em uso real e revisar pedidos simultâneos para a mesma data.</p></div><p className="festas-case__note">Estudo de caso em revisão. A demonstração usa uma conta e dados fictícios.</p></section>
     </div>
   </div>;
 }

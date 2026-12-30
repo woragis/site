@@ -162,22 +162,22 @@ export const projects: Project[] = [
   },
   {
     slug: "festas",
-    title: "Festas",
+    title: "Festa na Agenda",
     eyebrow: "SaaS · locação",
     summary:
       "Aplicação para locadoras de itens de festa, com operação administrativa e vitrine pública para pedidos por data.",
     scope: "SaaS · aplicação web",
     role: "Produto e engenharia",
-    stack: ["Go", "SvelteKit", "PostgreSQL", "Redis", "Stripe", "MinIO"],
+    stack: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Auth.js", "Stripe"],
     context:
       "Uma locação liga o catálogo e o estoque da empresa à escolha de itens e datas por parte do cliente final.",
     approach:
       "O produto separa a área administrativa `/app`, a vitrine `/loja` e o billing da assinatura. Os fluxos de cobrança também distinguem a assinatura SaaS do pagamento de um aluguel.",
     outcome:
-      "A documentação descreve catálogo, estoque, manutenção, equipe e pedidos. Demo pública não confirmada; a demonstração local usa dados fictícios e não deve expor credenciais seed ou configuração de storage.",
+      "A documentação descreve catálogo, estoque, manutenção, equipe e pedidos. Há uma demonstração pública, somente leitura, com dados fictícios.",
     selected: true,
     published: false,
-    links: [{ label: "Abrir demo (dono@festas.app · demo1234)", href: "https://festas.jezreel.dev" }, { label: "Repositório", href: "https://github.com/woragis/festas" }],
+    links: [{ label: "Abrir demo (dono@festanaagenda.app · demo1234)", href: "https://festanaagenda.jezreel.dev" }, { label: "Repositório", href: "https://github.com/BrynarAI/festas" }],
   },
   {
     slug: "lingo",
@@ -358,7 +358,7 @@ export const projects: Project[] = [
     approach:
       "O backend contém domínios separados para eventos, clientes, itens, atribuições, manutenção e pagamentos. A aplicação web tem telas para eventos e pagamentos, mas a documentação e a experiência ainda não formam um fluxo de produto coerente.",
     outcome:
-      "Case em revisão para distinguir Parties do Festas. O checkout está em detached HEAD; a página inicial web e o README mobile ainda parecem scaffolds, e os fluxos entre inventário, evento e pagamento precisam ser validados antes de apresentar o produto como funcional.",
+      "Case em revisão para distinguir Parties do Festa na Agenda. O checkout está em detached HEAD; a página inicial web e o README mobile ainda parecem scaffolds, e os fluxos entre inventário, evento e pagamento precisam ser validados antes de apresentar o produto como funcional.",
     selected: true,
     published: false,
     links: [{ label: "Abrir prévia", href: "https://parties.jezreel.dev" }],
@@ -3845,7 +3845,7 @@ export const articles: Article[] = [
   {
     slug: "disponibilidade-com-janelas-de-reserva",
     title: "Disponibilidade de locação é uma pergunta sobre intervalos de tempo",
-    category: "Backend · Festas",
+    category: "Backend · Festa na Agenda",
     summary:
       "Por que consultar apenas o status atual de um item não basta para saber se ele estará livre na data escolhida.",
     readingTime: "5 min",
