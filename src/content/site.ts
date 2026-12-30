@@ -1,5 +1,6 @@
 import projectCuration from "@/content/project-curation.json";
 import { publico } from "@/content/publico";
+import { artigosDonoDaVenda } from "@/content/artigos-dono-da-venda";
 
 export const site = {
   name: "Jezreel de Andrade",
@@ -656,6 +657,7 @@ export type ArticleStoryBlock =
   | { type: "callout"; id: string; title: string; body: string; tone?: "note" | "result" };
 
 export const articles: Article[] = [
+  ...artigosDonoDaVenda,
   {
     slug: "geolocalizacao-como-opcao-weatherly",
     title: "GPS negado, busca disponível: localização como opção no Weatherly",

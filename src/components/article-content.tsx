@@ -11,6 +11,11 @@ export function ArticleContent({ article }: { article: Article }) {
   return <div className="article-story">{article.story.map((block) => renderBlock(block, galleries))}</div>;
 }
 
+/** Trechos entre crases viram <code>. */
+function inlineCode(text: string) {
+  return text.split(/`([^`]+)`/g).map((part, index) => (index % 2 ? <code key={index}>{part}</code> : part));
+}
+
 function renderBlock(block: ArticleStoryBlock, galleries: Map<string, ProjectGalleryData>) {
   if (block.type === "heading") {
     return block.level === 3
@@ -18,7 +23,7 @@ function renderBlock(block: ArticleStoryBlock, galleries: Map<string, ProjectGal
       : <h2 className="article-story__heading" key={block.id}>{block.title}</h2>;
   }
   if (block.type === "paragraphs") {
-    return <div className="article-prose" key={block.id}>{block.paragraphs.map((paragraph, index) => <p key={`${block.id}-${index}`}>{paragraph}</p>)}</div>;
+    return <div className="article-prose" key={block.id}>{block.paragraphs.map((paragraph, index) => <p key={`${block.id}-${index}`}>{inlineCode(paragraph)}</p>)}</div>;
   }
   if (block.type === "code") {
     return <figure className="article-story__code" key={block.id}>
