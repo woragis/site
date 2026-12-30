@@ -95,14 +95,13 @@ export const projects: Project[] = [
       "O produto reúne clima atual, previsão horária e previsão para os próximos dias em uma experiência disponível na web e no celular.",
     approach:
       "A aplicação web usa Route Handlers como BFF para consultar o provedor de clima, manter a chave no servidor e aplicar cache de aproximadamente 15 minutos. O app mobile em Expo consome essa camada.",
-    outcome:
-      "O MVP documentado oferece busca por cidade e geolocalização, além de estados de carregamento e de erro para GPS e API. A demo web está registrada como produção na documentação do projeto.",
+    outcome: "O MVP oferece busca por cidade e geolocalização, com estados de carregamento e de erro para GPS e API. A versão web está publicada e pode ser testada.",
     selected: true,
-    published: false,
+    published: true,
     links: [
       { label: "Abrir demo", href: "https://weatherly.jezreel.dev" },
       { label: "Código web", href: "https://github.com/woragis/weatherly" },
-      { label: "Código mobile", href: "https://github.com/woragis/saas-weatherly-mobile" },
+      
     ],
   },
   {
@@ -140,7 +139,7 @@ export const projects: Project[] = [
       "A documentação delimita o escopo atual: emissão fiscal e integração TEF ficam fora do produto. A demonstração deve usar dados fictícios e não exibir as contas seed documentadas no README.",
     selected: true,
     published: false,
-    links: [{ label: "Abrir prévia", href: "https://prateleira.jezreel.dev" }, { label: "Repositório", href: "https://github.com/woragis/prateleira" }],
+    links: [{ label: "Abrir demo (dono@prateleira.app · demo1234)", href: "https://prateleira.jezreel.dev" }, { label: "Repositório", href: "https://github.com/woragis/prateleira" }],
   },
   {
     slug: "enem-study",
@@ -159,7 +158,7 @@ export const projects: Project[] = [
       "O case descreve o estado atual do código, não um lançamento concluído. O ambiente local usa IA demonstrativa por padrão; a correção de redação, o tutor e a cobertura do banco de questões precisam de validação antes de serem apresentados como recursos prontos.",
     selected: true,
     published: false,
-    links: [{ label: "Abrir prévia", href: "https://enem.jezreel.dev" }, { label: "Repositório", href: "https://github.com/woragis/saas-enem" }],
+    links: [{ label: "Abrir prévia", href: "https://enem.jezreel.dev" }],
   },
   {
     slug: "festas",
@@ -178,7 +177,7 @@ export const projects: Project[] = [
       "A documentação descreve catálogo, estoque, manutenção, equipe e pedidos. Demo pública não confirmada; a demonstração local usa dados fictícios e não deve expor credenciais seed ou configuração de storage.",
     selected: true,
     published: false,
-    links: [{ label: "Abrir prévia", href: "https://festas.jezreel.dev" }, { label: "Repositório", href: "https://github.com/woragis/festas" }],
+    links: [{ label: "Abrir demo (dono@festas.app · demo1234)", href: "https://festas.jezreel.dev" }, { label: "Repositório", href: "https://github.com/woragis/festas" }],
   },
   {
     slug: "lingo",
@@ -197,7 +196,7 @@ export const projects: Project[] = [
       "A documentação deixa explícito que IA e reconhecimento de fala podem operar em modo simulado no lab. A voz real depende de configuração do worker de transcrição; conversa em tempo real é roadmap.",
     selected: true,
     published: false,
-    links: [{ label: "Abrir prévia", href: "https://lingo.jezreel.dev" }, { label: "Repositório", href: "https://github.com/woragis/lingo" }],
+    links: [{ label: "Abrir prévia", href: "https://lingo.jezreel.dev" }],
   },
   {
     slug: "praxis",
@@ -216,7 +215,7 @@ export const projects: Project[] = [
       "O repositório documenta fluxos de aprendizagem, app web e cliente Flutter, além de testes unitários, smoke e E2E. O preview e os gates operacionais de produção ainda precisam ser validados antes de apresentar o produto como lançamento ativo.",
     selected: true,
     published: false,
-    links: [{ label: "Abrir prévia", href: "https://praxis.jezreel.dev" }, { label: "Repositório", href: "https://github.com/woragis/mimo" }],
+    links: [{ label: "Abrir prévia", href: "https://praxis.jezreel.dev" }],
   },
   {
     slug: "gaudivo",
@@ -235,7 +234,7 @@ export const projects: Project[] = [
       "O código revisado contém uma aplicação web com onboarding, aprendizagem e revisão. O plano é levar o produto às lojas Android e iOS; a publicação e um cliente mobile ainda não estão confirmados neste repositório.",
     selected: true,
     published: false,
-    links: [{ label: "Abrir demo", href: "https://gaudivo.jezreel.dev" }, { label: "Repositório", href: "https://github.com/woragis/gaudivo" }],
+    links: [{ label: "Abrir demo", href: "https://gaudivo.jezreel.dev" }],
   },
   {
     slug: "scholar",
@@ -254,7 +253,6 @@ export const projects: Project[] = [
       "O repositório documenta o fluxo de curso, preview e player, além de uma integração de cobrança cuja operação real exige configuração do Platform Core e Stripe. A página de currículo próprio e o soft-launch ainda precisam ser validados antes de apresentar o serviço como lançado.",
     selected: true,
     published: false,
-    links: [{ label: "Repositório", href: "https://github.com/woragis/saas-scholar" }],
   },
   {
     slug: "consultorio-nutricional",
@@ -277,21 +275,18 @@ export const projects: Project[] = [
   {
     slug: "treino-pessoal",
     links: [{ label: "Abrir demo", href: "https://treino.jezreel.dev" }],
-    title: "Protótipo de acompanhamento de treinos",
+    title: "Forte — acompanhamento de treinos",
     eyebrow: "Protótipo · fitness",
-    summary:
-      "Aplicação individual para planejar rotinas, registrar séries durante o treino e acompanhar histórico e evolução no navegador.",
+    summary: "Aplicação individual para acompanhar o plano semanal de musculação, registrar carga e repetições por série e ver a evolução de cada exercício.",
     scope: "Protótipo web · armazenamento local",
     role: "Produto e desenvolvimento",
     stack: ["React", "JavaScript", "Vite", "localStorage", "Recharts"],
     context:
       "Acompanhar um treino envolve alternar entre a rotina planejada, o registro de cada série e a consulta do que aconteceu em sessões anteriores.",
-    approach:
-      "O protótipo reúne treino do dia, edição de rotinas, registro de carga e repetições, cronômetro de descanso, histórico e gráficos de evolução. Os dados ficam no armazenamento local do navegador.",
-    outcome:
-      "É um protótipo individual, não um SaaS multiusuário: não há sincronização remota no app de origem. Existe outro protótipo chamado Forte, mas a relação entre os dois e qual será a base de uma possível evolução ainda estão em avaliação.",
+    approach: "O app reúne o plano da semana, registro de carga e repetições, cronômetro de descanso, histórico de peso corporal, gráficos por exercício e fichas com explicações e imagens do catálogo wger, com autoria e licença. Os dados ficam no armazenamento local do navegador.",
+    outcome: "É um protótipo individual, não um SaaS multiusuário: não há conta nem sincronização entre dispositivos. A versão web está publicada e pode ser testada.",
     selected: true,
-    published: false,
+    published: true,
   },
   {
     slug: "fitness-progress",
@@ -366,7 +361,7 @@ export const projects: Project[] = [
       "Case em revisão para distinguir Parties do Festas. O checkout está em detached HEAD; a página inicial web e o README mobile ainda parecem scaffolds, e os fluxos entre inventário, evento e pagamento precisam ser validados antes de apresentar o produto como funcional.",
     selected: true,
     published: false,
-    links: [{ label: "Abrir prévia", href: "https://parties.jezreel.dev" }, { label: "Repositório", href: "https://github.com/woragis/parties" }],
+    links: [{ label: "Abrir prévia", href: "https://parties.jezreel.dev" }],
   },
   {
     slug: "domains-finder",
@@ -553,26 +548,21 @@ export const projects: Project[] = [
       "É uma toolbox de pesquisa pessoal, não um dashboard ou produto hospedado. A cobertura de fontes e a execução atual de cada submódulo ainda precisam ser verificadas; resultados de mídia ficam locais e não devem ser redistribuídos sem direitos apropriados.",
     selected: true,
     published: false,
-    links: [{ label: "Repositório", href: "https://github.com/woragis/search" }],
   },
   {
     slug: "pokemon-wiki",
     links: [{ label: "Abrir demo", href: "https://pokewiki.jezreel.dev" }],
-    title: "Pokémon Wiki · em validação",
-    eyebrow: "Projeto de fã · escopo a confirmar",
-    summary:
-      "Repositório candidato para uma wiki Pokémon; não foi possível revisar o código nem confirmar as páginas existentes.",
-    scope: "Aplicação e dados a confirmar",
-    role: "Projeto pessoal · contribuição a confirmar",
-    stack: ["Tecnologias a confirmar"],
-    context:
-      "Uma wiki precisa de dados rastreáveis, páginas de consulta úteis e uma política clara para fontes, atualizações e materiais visuais.",
-    approach:
-      "A ficha local identifica um repositório Pokémon Wiki separado do Pokémon Center, mas o acesso ao remoto exige autenticação nesta revisão. Não foi possível verificar tecnologias, conteúdo, arquitetura ou funcionalidades.",
-    outcome:
-      "O case permanece provisório e sem link público. Antes de descrevê-lo como wiki funcional, é preciso recuperar acesso, entender sua relação com Pokémon Center e validar direitos de uso de dados e imagens. É um projeto independente de fã, sem afiliação oficial.",
+    title: "Pokémon Wiki",
+    eyebrow: "Projeto de fã · front-end",
+    summary: "Wiki de fã com Pokédex da primeira geração, página de cada Pokémon, lista de jogos e guias.",
+    scope: "Web · front-end com dados locais",
+    role: "Projeto pessoal",
+    stack: ["React", "TypeScript", "Redux", "React Router"],
+    context: "Um projeto para praticar navegação, organização de estado e apresentação de um catálogo com muitos itens.",
+    approach: "Aplicação React com rotas para Pokédex, detalhes, jogos e guias, e os dados mantidos no próprio front-end com Redux. A área de emulador ainda não foi implementada.",
+    outcome: "A versão web está publicada. É um projeto independente de fã, sem afiliação oficial com os detentores da marca.",
     selected: true,
-    published: false,
+    published: true,
   },
   {
     slug: "testmaster",
@@ -591,7 +581,7 @@ export const projects: Project[] = [
       "O estudo de caso deve ficar distinto do ENEM Study: Testmaster é o fluxo de PDF e flashcards; ENEM Study é a plataforma mais ampla. Os detalhes de modelo, limites e fallback ainda precisam ser conferidos na versão demonstrada.",
     selected: true,
     published: false,
-    links: [{ label: "Abrir prévia", href: "https://testmaster.jezreel.dev" }, { label: "Repositório", href: "https://github.com/woragis/testmaster" }],
+    links: [{ label: "Abrir demo (somente leitura)", href: "https://testmaster.jezreel.dev" }],
   },
   {
     slug: "dotfiles-arch-linux",
@@ -2372,6 +2362,7 @@ export const articles: Article[] = [
   },
   {
     slug: "consistencia-eventual-leitura-atrasada",
+    cover: { src: "/articles/consistencia-eventual-leitura-atrasada/capa-16x9.webp", alt: "Capa do artigo Consistência eventual: por que a leitura pode estar atrasada?", width: 1600, height: 900 },
     title: "Consistência eventual: por que a leitura pode estar atrasada?",
     category: "Arquitetura de software",
     summary: "Uma escrita aceita e uma projeção de leitura podem divergir temporariamente. O fluxo precisa mostrar esse estado, definir como propaga mudanças e explicar quando ocorre reconciliação.",
@@ -2475,6 +2466,7 @@ export const articles: Article[] = [
   },
   {
     slug: "architecture-decision-records-adrs",
+    cover: { src: "/articles/architecture-decision-records-adrs/capa-16x9.webp", alt: "Capa do artigo ADRs: como lembrar por que uma decisão foi tomada?", width: 1600, height: 900 },
     title: "ADRs: como lembrar por que uma decisão foi tomada?",
     category: "Arquitetura de software",
     summary: "Um ADR curto preserva o contexto, a escolha e as consequências de uma decisão significativa. Ele ajuda quem chega depois sem transformar cada detalhe técnico em processo de aprovação.",
@@ -2578,6 +2570,7 @@ export const articles: Article[] = [
   },
   {
     slug: "observabilidade-logs-metricas-traces",
+    cover: { src: "/articles/observabilidade-logs-metricas-traces/capa-16x9.webp", alt: "Capa do artigo Observabilidade: por que essa requisição falhou?", width: 1600, height: 900 },
     title: "Observabilidade: por que essa requisição falhou?",
     category: "Arquitetura de software",
     summary: "Logs, métricas e traces respondem perguntas diferentes. Correlacionados, ajudam a seguir uma operação por componentes sem transformar observabilidade em uma coleção de dashboards.",
@@ -2681,6 +2674,7 @@ export const articles: Article[] = [
   },
   {
     slug: "resiliencia-timeout-retry-circuit-breaker",
+    cover: { src: "/articles/resiliencia-timeout-retry-circuit-breaker/capa-16x9.webp", alt: "Capa do artigo Resiliência: como uma falha não vira uma cascata?", width: 1600, height: 900 },
     title: "Resiliência: como uma falha não vira uma cascata?",
     category: "Arquitetura de software",
     summary: "Timeout, retry, circuit breaker e bulkhead resolvem problemas diferentes. Aplicados sem limites ou conhecimento da operação, podem aumentar a carga e piorar a falha que tentavam esconder.",
@@ -2784,6 +2778,7 @@ export const articles: Article[] = [
   },
   {
     slug: "api-sincrona-assincrona-trabalho-longo",
+    cover: { src: "/articles/api-sincrona-assincrona-trabalho-longo/capa-16x9.webp", alt: "Capa do artigo API síncrona ou assíncrona: responder agora ou aceitar o trabalho?", width: 1600, height: 900 },
     title: "API síncrona ou assíncrona: responder agora ou aceitar o trabalho?",
     category: "Arquitetura de software",
     summary: "Uma operação curta pode responder com o resultado. Uma tarefa longa pode ser aceita e acompanhada por estado, mas isso adiciona persistência, retry e uma nova experiência de produto.",
@@ -2887,6 +2882,7 @@ export const articles: Article[] = [
   },
   {
     slug: "migracao-esquema-expandir-migrar-contrair",
+    cover: { src: "/articles/migracao-esquema-expandir-migrar-contrair/capa-16x9.webp", alt: "Capa do artigo Migração de banco sem parar todos os deploys", width: 1600, height: 900 },
     title: "Migração de banco sem parar todos os deploys",
     category: "Arquitetura de software",
     summary: "Expandir, migrar e contrair permite que versões antiga e nova convivam durante uma mudança incompatível de schema. A sequência reduz acoplamento entre deploy e migração, mas exige cuidado com dados e locks.",
@@ -2990,6 +2986,7 @@ export const articles: Article[] = [
   },
   {
     slug: "feature-flags-deploy-lancamento",
+    cover: { src: "/articles/feature-flags-deploy-lancamento/capa-16x9.webp", alt: "Capa do artigo Feature flags: deploy não precisa ser lançamento", width: 1600, height: 900 },
     title: "Feature flags: deploy não precisa ser lançamento",
     category: "Arquitetura de software",
     summary: "Uma flag pode separar a publicação de código da exposição de um recurso. O ganho de rollout controlado vem com trabalho de ownership, métricas, limpeza e segurança para estados ligados e desligados.",
@@ -3093,6 +3090,7 @@ export const articles: Article[] = [
   },
   {
     slug: "seguranca-menor-privilegio-componentes",
+    cover: { src: "/articles/seguranca-menor-privilegio-componentes/capa-16x9.webp", alt: "Capa do artigo Segurança: dê a cada componente só o acesso necessário", width: 1600, height: 900 },
     title: "Segurança: dê a cada componente só o acesso necessário",
     category: "Arquitetura de software",
     summary: "Menor privilégio limita o impacto de credenciais ou componentes comprometidos. Permissões devem refletir ação e escopo de cada identidade, acompanhadas por auditoria e revisão.",
@@ -3196,6 +3194,7 @@ export const articles: Article[] = [
   },
   {
     slug: "multi-tenancy-espectro-isolamento",
+    cover: { src: "/articles/multi-tenancy-espectro-isolamento/capa-16x9.webp", alt: "Capa do artigo Multi-tenancy: quanto isolamento cada cliente precisa?", width: 1600, height: 900 },
     title: "Multi-tenancy: quanto isolamento cada cliente precisa?",
     category: "Arquitetura de software",
     summary: "Multi-tenancy é um espectro entre recursos compartilhados e dedicados. A escolha equilibra custo, operação, requisitos de isolamento, capacidade e risco de vazamento entre tenants.",
@@ -3299,6 +3298,7 @@ export const articles: Article[] = [
   },
   {
     slug: "cache-aside-frescor-fonte-verdade",
+    cover: { src: "/articles/cache-aside-frescor-fonte-verdade/capa-16x9.webp", alt: "Capa do artigo Cache: que dado pode ficar desatualizado?", width: 1600, height: 900 },
     title: "Cache: que dado pode ficar desatualizado?",
     category: "Arquitetura de software",
     summary: "Cache-aside pode reduzir leituras repetidas, mas cria uma cópia temporária com política de frescor e falha. A fonte de verdade e a estratégia de invalidação precisam estar claras.",
@@ -3402,6 +3402,7 @@ export const articles: Article[] = [
   },
   {
     slug: "funcao-job-ou-worker-continuo",
+    cover: { src: "/articles/funcao-job-ou-worker-continuo/capa-16x9.webp", alt: "Capa do artigo Função, job ou worker contínuo?", width: 1600, height: 900 },
     title: "Função, job ou worker contínuo?",
     category: "Arquitetura de software",
     summary: "Escolha o modelo de execução pelo ciclo de vida do trabalho: resposta a evento, tarefa finita ou consumo persistente. O nome da infraestrutura não substitui limites, retries e operação.",
@@ -3505,6 +3506,7 @@ export const articles: Article[] = [
   },
   {
     slug: "ownership-linhagem-de-dados-confianca",
+    cover: { src: "/articles/ownership-linhagem-de-dados-confianca/capa-16x9.webp", alt: "Capa do artigo Dados: de onde veio este número?", width: 1600, height: 900 },
     title: "Dados: de onde veio este número?",
     category: "Arquitetura de software",
     summary: "Ownership, qualidade e linhagem ajudam a explicar como um indicador foi produzido e quem responde por ele. Documente primeiro transformações importantes, não cada cópia de dado.",
@@ -3608,6 +3610,7 @@ export const articles: Article[] = [
   },
   {
     slug: "abstracao-ou-duplicacao-custo-de-mudanca",
+    cover: { src: "/articles/abstracao-ou-duplicacao-custo-de-mudanca/capa-16x9.webp", alt: "Capa do artigo Abstrair ou duplicar: qual mudança você está preparando?", width: 1600, height: 900 },
     title: "Abstrair ou duplicar: qual mudança você está preparando?",
     category: "Arquitetura de software",
     summary: "Duplicação pode preservar clareza enquanto variações ainda são incertas; abstração vale quando comportamentos evoluem juntos e uma regra compartilhada reduz o custo de mudança.",
@@ -3711,6 +3714,7 @@ export const articles: Article[] = [
   },
   {
     slug: "divida-tecnica-priorizar-risco-de-mudanca",
+    cover: { src: "/articles/divida-tecnica-priorizar-risco-de-mudanca/capa-16x9.webp", alt: "Capa do artigo Dívida técnica: qual problema estrutural resolver primeiro?", width: 1600, height: 900 },
     title: "Dívida técnica: qual problema estrutural resolver primeiro?",
     category: "Arquitetura de software",
     summary: "Dívida técnica descreve um trade-off e seus custos, não um rótulo moral. Priorize problemas pelo impacto observável, risco e mudanças de produto que estão próximas.",
