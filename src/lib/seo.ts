@@ -8,12 +8,14 @@ export function absoluteUrl(path: string) {
 
 export function pageMetadata(title: string, description: string, path: string): Metadata {
   const url = absoluteUrl(path);
+  // openGraph de página substitui o do layout: sem isto a imagem padrão se perde.
+  const images = [absoluteUrl("/opengraph-image")];
   return {
     title,
     description,
     alternates: { canonical: url },
-    openGraph: { title, description, url, siteName: "Jezreel de Andrade — Portfólio", locale: "pt_BR", type: "website" },
-    twitter: { card: "summary_large_image", title, description },
+    openGraph: { title, description, url, siteName: "Jezreel de Andrade — Portfólio", locale: "pt_BR", type: "website", images },
+    twitter: { card: "summary_large_image", title, description, images },
   };
 }
 
